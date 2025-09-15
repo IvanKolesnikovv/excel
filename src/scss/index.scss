@@ -1,0 +1,26 @@
+@import url("https://fonts.googleapis.com/css2?family=Mozilla+Headline:wght@200..700&family=Nabla&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+@import "~normalize.css";
+@import "dashboard";
+@import "header";
+@import "toolbar";
+@import "formula";
+@import "table";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Roboto", system-ui;
+  font-size: 12px;
+}
+
+.excel {
+  position: relative;
+  color: #888;
+  height: 100%;
+  max-width: 100%;
+  font-size: 0.8rem;
+}
